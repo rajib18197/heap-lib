@@ -1,0 +1,15 @@
+{
+  "name": "@raju/heap",
+  "version": "1.0.0",
+  "description": "Personal production-grade Heap data structure library",
+  "main": "index.ts",
+  "types": "index.ts",
+  "keywords": [
+    "heap",
+    "data-structures",
+    "priority-queue"
+  ],
+  "author": "Ra Ju",
+  "license": "ISC",
+  "private": true
+}
